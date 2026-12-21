@@ -1,0 +1,1319 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-21",
+  "sourceUrl": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
+  "license": "Licence Ouverte 2.0 (Etalab) pour les données publiques DGFiP",
+  "publisher": {
+    "name": "Comparateur Plateformes Agréées",
+    "url": "https://comparateur-plateformes-agreees.fr/plateformes-agreees/",
+    "contact": "contact@comparateur-plateformes-agreees.fr"
+  },
+  "totalCount": 159,
+  "entries": [
+    {
+      "id": "gp",
+      "name": "@GP",
+      "siren": "429321201",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.atgp.net/",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "ipaidthat-pa-des-banques-populaires-et-caisses-d-epargne",
+      "name": "@iPaidThat - PA des Banques Populaires et Caisses d'Épargne",
+      "siren": "829997451",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://ipaidthat.io/fr",
+      "registeredAt": "2026-01-06"
+    },
+    {
+      "id": "a-cube",
+      "name": "A-CUBE",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.acubeapi.com/",
+      "registeredAt": "2026-07-21"
+    },
+    {
+      "id": "abby",
+      "name": "ABBY",
+      "siren": "882470255",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://abby.fr/",
+      "registeredAt": "2026-01-29"
+    },
+    {
+      "id": "accenture",
+      "name": "ACCENTURE",
+      "siren": "732075312",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.accenture.com/fr-fr",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "ademico-software",
+      "name": "ADEMICO SOFTWARE",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://ademico-software.com/",
+      "registeredAt": "2026-01-16"
+    },
+    {
+      "id": "agena-3000",
+      "name": "AGENA 3000",
+      "siren": "880231014",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.agena3000.com/fr/nos-solutions/a3-e-facture",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "agicap",
+      "name": "AGICAP",
+      "siren": "823248703",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://agicap.com/fr/",
+      "registeredAt": "2026-01-20"
+    },
+    {
+      "id": "ags-records-management",
+      "name": "AGS RECORDS MANAGEMENT",
+      "siren": "434869293",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.ags-recordsmanagement.com/",
+      "registeredAt": "2026-07-15"
+    },
+    {
+      "id": "arratech",
+      "name": "Arratech",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.arratech.com/",
+      "registeredAt": "2026-07-03"
+    },
+    {
+      "id": "arteva",
+      "name": "ARTEVA",
+      "siren": "490794427",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.arteva.fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "aruba-s-p-a",
+      "name": "Aruba S.p.A.",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.arubaonesuite.fr/",
+      "registeredAt": "2026-07-29"
+    },
+    {
+      "id": "avalara",
+      "name": "AVALARA",
+      "siren": "814232740",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.avalara.com/eu/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "axelor",
+      "name": "AXELOR",
+      "siren": "853473478",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://axelor.com/fr/",
+      "registeredAt": "2026-04-13"
+    },
+    {
+      "id": "axonaut",
+      "name": "AXONAUT",
+      "siren": "918385683",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://axonaut.com/",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "axway-software",
+      "name": "AXWAY SOFTWARE",
+      "siren": "433977980",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.axway.com/fr",
+      "registeredAt": "2026-04-14"
+    },
+    {
+      "id": "azopio",
+      "name": "AZOPIO",
+      "siren": "821449634",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.azopio.com/fr/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "b2brouter",
+      "name": "B2BRouter",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.b2brouter.net/fr",
+      "registeredAt": "2025-12-12"
+    },
+    {
+      "id": "b4value-net",
+      "name": "B4VALUE.NET",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.b4value.net/en/",
+      "registeredAt": "2026-03-04"
+    },
+    {
+      "id": "basikon",
+      "name": "Basikon",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.basikon.com/fr",
+      "registeredAt": "2026-11-09"
+    },
+    {
+      "id": "basware",
+      "name": "BASWARE",
+      "siren": "452052780",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.basware.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "bc-solutions",
+      "name": "BC SOLUTIONS",
+      "siren": "445023427",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://bcsolutions.fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "be-fresh-s-a-r-l",
+      "name": "BE FRESH S.à r.l.",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://befresh.lu/",
+      "registeredAt": "2026-10-12"
+    },
+    {
+      "id": "billit",
+      "name": "BILLIT",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.billit.eu/fr-be/",
+      "registeredAt": "2025-12-19"
+    },
+    {
+      "id": "blg",
+      "name": "BLG",
+      "siren": "513248328",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.blgcloud.fr/",
+      "registeredAt": "2026-08-26"
+    },
+    {
+      "id": "cbs-corporate-business-solutions",
+      "name": "CBS Corporate Business Solutions",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cbs-consulting.com/en/",
+      "registeredAt": "2026-02-25"
+    },
+    {
+      "id": "cecurity",
+      "name": "CECURITY",
+      "siren": "383241056",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cecurity.com",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "cegedim",
+      "name": "CEGEDIM",
+      "siren": "350422622",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cegedim.fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "cegi-alfa",
+      "name": "CEGI ALFA",
+      "siren": "319960142",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cegi.fr/",
+      "registeredAt": "2026-04-14"
+    },
+    {
+      "id": "cegid",
+      "name": "CEGID",
+      "siren": "410218010",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cegid.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "chaintrust-by-visma",
+      "name": "CHAINTRUST BY VISMA",
+      "siren": "842804858",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.chaintrust.io",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "cleartax",
+      "name": "CLEARTAX",
+      "siren": "491096350",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.cleartax.com/fr",
+      "registeredAt": "2026-04-24"
+    },
+    {
+      "id": "comarch-sa",
+      "name": "COMARCH SA",
+      "siren": "500252606",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.comarch.com/",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "cyclope",
+      "name": "CYCLOPE",
+      "siren": "988397865",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://cyclope.digital/",
+      "registeredAt": "2026-08-25"
+    },
+    {
+      "id": "darva",
+      "name": "DARVA",
+      "siren": "345133128",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.darva.com",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "dext",
+      "name": "DEXT",
+      "siren": "828986109",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://dext.com/fr/produits/logiciel-facturation",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "digipharmacie",
+      "name": "DIGIPHARMACIE",
+      "siren": "850219056",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://digipharmacie.fr/",
+      "registeredAt": "2025-12-23"
+    },
+    {
+      "id": "digital-technologies",
+      "name": "DIGITAL TECHNOLOGIES",
+      "siren": "921393518",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://digtechs.com/?lang=fr",
+      "registeredAt": "2025-12-15"
+    },
+    {
+      "id": "docnova-melasoft-gmbh",
+      "name": "Docnova, MELASOFT GmbH",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.melasoft.com/",
+      "registeredAt": "2026-05-13"
+    },
+    {
+      "id": "docoon",
+      "name": "DOCOON",
+      "siren": "522877851",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://docoon.com",
+      "registeredAt": "2025-12-15"
+    },
+    {
+      "id": "docoon-immo-freedz",
+      "name": "DOCOON IMMO / FREEDZ",
+      "siren": "338698384",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://docoon.immo/",
+      "registeredAt": "2025-12-23"
+    },
+    {
+      "id": "docuware",
+      "name": "DOCUWARE",
+      "siren": "505184754",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://start.docuware.com/fr/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "dokapi",
+      "name": "DOKAPI",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.dokapi.io/",
+      "registeredAt": "2026-07-08"
+    },
+    {
+      "id": "dougs-facturation-gratuite",
+      "name": "Dougs Facturation gratuite",
+      "siren": "810319517",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.dougs.fr/logiciel-facturation-gratuit/",
+      "registeredAt": "2025-12-12"
+    },
+    {
+      "id": "doxallia",
+      "name": "DOXALLIA",
+      "siren": "397775305",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.doxallia.com",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "ecosio-intercom-a-vertex-company",
+      "name": "ecosio InterCom, a Vertex Company",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://ecosio.com/fr/",
+      "registeredAt": "2026-04-30"
+    },
+    {
+      "id": "edicom-france",
+      "name": "EDICOM France",
+      "siren": "444658181",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://edicomgroup.fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "edicom-group",
+      "name": "EDICOM Group",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://edicomgroup.com",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "edics-france",
+      "name": "EDICS France",
+      "siren": "518385745",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://edics.fr/",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "edieyes-vision-care",
+      "name": "EdiEyes Vision Care",
+      "siren": "441304367",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.edieyes.fr/",
+      "registeredAt": "2026-06-01"
+    },
+    {
+      "id": "edt",
+      "name": "EDT",
+      "siren": "352753800",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.group-edt.fr/",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "eezi-powered-by-vat-it",
+      "name": "Eezi-powered by VAT IT",
+      "siren": "512610593",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://eezi.io/",
+      "registeredAt": "2026-01-13"
+    },
+    {
+      "id": "effinum-by-spee",
+      "name": "Effinum by SPEE",
+      "siren": "904987815",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.effinum.fr/",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "enerj",
+      "name": "ENERJ",
+      "siren": "827816968",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.enerj.fr/",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "entropics",
+      "name": "ENTROPICS",
+      "siren": "502407950",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://entropics.fr",
+      "registeredAt": "2026-01-13"
+    },
+    {
+      "id": "esalink",
+      "name": "ESALINK",
+      "siren": "481412245",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.esalink.com",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "esi",
+      "name": "ESI",
+      "siren": "493029433",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.esi-groupe.com/",
+      "registeredAt": "2026-01-13"
+    },
+    {
+      "id": "esker",
+      "name": "ESKER",
+      "siren": "331518498",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.esker.fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "euro-information",
+      "name": "EURO INFORMATION",
+      "siren": "408172021",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.e-i.com/fr",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "ey-expertises-transactions",
+      "name": "EY Expertises & Transactions",
+      "siren": "499087625",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.ey.com/fr_fr",
+      "registeredAt": "2026-11-19"
+    },
+    {
+      "id": "facnote-pdp",
+      "name": "FACNOTE PDP",
+      "siren": "813779691",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.facnote.com/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "facturesapp",
+      "name": "FACTURESAPP",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.facturesapp.com/",
+      "registeredAt": "2026-10-09"
+    },
+    {
+      "id": "fiducial-cloud",
+      "name": "FIDUCIAL CLOUD",
+      "siren": "480650712",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.fiducial.fr",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "fiskaltrust",
+      "name": "FISKALTRUST",
+      "siren": "841590243",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://fiskaltrust.eu/fr-fr/",
+      "registeredAt": "2026-08-28"
+    },
+    {
+      "id": "flowie",
+      "name": "FLOWIE",
+      "siren": "921376265",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.get-flowie.com/",
+      "registeredAt": "2026-01-07"
+    },
+    {
+      "id": "fonoa-technologies-limited",
+      "name": "Fonoa Technologies Limited",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.fonoa.com/",
+      "registeredAt": "2026-04-29"
+    },
+    {
+      "id": "fulll",
+      "name": "FULLL",
+      "siren": "443516877",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.fulll.fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "generix-group",
+      "name": "GENERIX Group",
+      "siren": "377619150",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.generixgroup.com/fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "gep",
+      "name": "GEP",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.gep.com/software/e-invoicing",
+      "registeredAt": "2026-06-17"
+    },
+    {
+      "id": "gestav",
+      "name": "GESTAV",
+      "siren": "790846679",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://gestav.com/",
+      "registeredAt": "2025-12-19"
+    },
+    {
+      "id": "groupe-sigma",
+      "name": "GROUPE SIGMA",
+      "siren": "879868206",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.sigma.fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "gurusoft",
+      "name": "GURUSOFT",
+      "siren": "993598234",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://guru-soft.com/fr/france/",
+      "registeredAt": "2026-03-31"
+    },
+    {
+      "id": "iaf",
+      "name": "IAF",
+      "siren": "513569053",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.assistances.fr/",
+      "registeredAt": "2026-06-15"
+    },
+    {
+      "id": "icd-international",
+      "name": "ICD International",
+      "siren": "345397673",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://icdint.fr",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "iedi-aps",
+      "name": "iEDI ApS",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.iedi.com/",
+      "registeredAt": "2026-02-11"
+    },
+    {
+      "id": "iga-assurance",
+      "name": "IGA ASSURANCE",
+      "siren": "433931235",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.iga-assurance.fr/",
+      "registeredAt": "2026-03-03"
+    },
+    {
+      "id": "in-te-s-a-spa",
+      "name": "In.Te.S.A. spa",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.intesa.it/",
+      "registeredAt": "2026-08-06"
+    },
+    {
+      "id": "indicom",
+      "name": "INDICOM",
+      "siren": "999269384",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.indicom.eu/en/idc-home",
+      "registeredAt": "2026-01-13"
+    },
+    {
+      "id": "indy",
+      "name": "INDY",
+      "siren": "820648830",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.indy.fr/",
+      "registeredAt": "2026-01-09"
+    },
+    {
+      "id": "inexchange-aps",
+      "name": "Inexchange ApS",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://mysupply.dk/en",
+      "registeredAt": "2026-03-03"
+    },
+    {
+      "id": "infologic",
+      "name": "INFOLOGIC",
+      "siren": "414347856",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.infologic-copilote.fr/",
+      "registeredAt": "2026-01-28"
+    },
+    {
+      "id": "insiders-technologies-gmbh",
+      "name": "Insiders Technologies GmbH",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://insiders-technologies.com/en/",
+      "registeredAt": "2026-11-02"
+    },
+    {
+      "id": "invopop",
+      "name": "INVOPOP",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.invopop.com/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "iopole",
+      "name": "IOPOLE",
+      "siren": "922304308",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.iopole.com",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "itesoft",
+      "name": "ITESOFT",
+      "siren": "330265323",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.itesoft.com/fr",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "jefacture-com",
+      "name": "jefacture.com",
+      "siren": "403156540",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.ecma-solutions.com",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "kalanda",
+      "name": "KALANDA",
+      "siren": "951341379",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.kalanda.net/",
+      "registeredAt": "2026-10-09"
+    },
+    {
+      "id": "klekoon",
+      "name": "KLEKOON",
+      "siren": "421401803",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.klekoon.com/",
+      "registeredAt": "2026-01-16"
+    },
+    {
+      "id": "kolecto-pa",
+      "name": "KOLECTO PA",
+      "siren": "844589226",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.kolecto.fr",
+      "registeredAt": "2026-04-22"
+    },
+    {
+      "id": "kolecto-pdp",
+      "name": "KOLECTO PDP",
+      "siren": "844589226",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.kolecto.fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "konica-minolta-business-solutions-france",
+      "name": "Konica Minolta Business Solutions France",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.konicaminolta.fr/fr-fr",
+      "registeredAt": "2026-11-03"
+    },
+    {
+      "id": "le-village-connecte",
+      "name": "LE VILLAGE CONNECTE",
+      "siren": "892703349",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://village-connecte.fr/",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "logilec",
+      "name": "LOGILEC",
+      "siren": "423793785",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.logilec.fr/",
+      "registeredAt": "2026-01-06"
+    },
+    {
+      "id": "lucca",
+      "name": "LUCCA",
+      "siren": "441637691",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.lucca.fr",
+      "registeredAt": "2026-04-24"
+    },
+    {
+      "id": "lundi-matin",
+      "name": "LUNDI MATIN",
+      "siren": "499092930",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.lundimatin.fr/",
+      "registeredAt": "2026-08-24"
+    },
+    {
+      "id": "macompta-fr",
+      "name": "MACOMPTA.FR",
+      "siren": "499890424",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.macompta.fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "marosa",
+      "name": "MAROSA",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://marosavat.com/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "medius",
+      "name": "MEDIUS",
+      "siren": "810794610",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.medius.com/fr",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "my-fiteco",
+      "name": "MY FITECO",
+      "siren": "557150067",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://myfiteco.com/",
+      "registeredAt": "2026-05-12"
+    },
+    {
+      "id": "my-unisoft",
+      "name": "MY UNISOFT",
+      "siren": "840143275",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://myunisoft.fr/",
+      "registeredAt": "2026-04-15"
+    },
+    {
+      "id": "my-eddy",
+      "name": "MY-EDDY",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://dailyapps.fr/",
+      "registeredAt": "2026-10-12"
+    },
+    {
+      "id": "mykinexo-pdp",
+      "name": "MyKinexo PDP",
+      "siren": "834979387",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.kinexo.fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "n2f-pdp",
+      "name": "N2F PDP",
+      "siren": "828686873",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.n2f.com/fr/note-de-frais/",
+      "registeredAt": "2025-12-19"
+    },
+    {
+      "id": "neotimo",
+      "name": "NEOTIMO",
+      "siren": "529345241",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://neotimo.com/",
+      "registeredAt": "2026-04-13"
+    },
+    {
+      "id": "ntt-data-business-solutions",
+      "name": "NTT DATA Business Solutions",
+      "siren": "432065191",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://fr.nttdata.com/",
+      "registeredAt": "2026-05-13"
+    },
+    {
+      "id": "odoo",
+      "name": "ODOO",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.odoo.com/fr_FR",
+      "registeredAt": "2026-04-15"
+    },
+    {
+      "id": "officein",
+      "name": "OfficeIn",
+      "siren": "792030751",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://officein.fr/",
+      "registeredAt": "2026-07-09"
+    },
+    {
+      "id": "one-up",
+      "name": "ONE UP",
+      "siren": "399838101",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://smallbusiness.oneup.com/fr/",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "open-bee",
+      "name": "OPEN BEE",
+      "siren": "504389446",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.openbee.com",
+      "registeredAt": "2026-01-12"
+    },
+    {
+      "id": "opentext",
+      "name": "OPENTEXT",
+      "siren": "484149166",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.opentext.fr",
+      "registeredAt": "2025-12-12"
+    },
+    {
+      "id": "pagero",
+      "name": "PAGERO",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.pagero.com/fr",
+      "registeredAt": "2025-12-19"
+    },
+    {
+      "id": "paragon",
+      "name": "PARAGON",
+      "siren": "320496789",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.paragon.world/fr",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "payflows",
+      "name": "PAYFLOWS",
+      "siren": "912610649",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://payflows.io",
+      "registeredAt": "2026-04-15"
+    },
+    {
+      "id": "pennylane",
+      "name": "PENNYLANE",
+      "siren": "503161580",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.pennylane.com/fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "pitney-bowes",
+      "name": "PITNEY BOWES",
+      "siren": "562046235",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.pitneybowes.com/fr",
+      "registeredAt": "2026-01-13"
+    },
+    {
+      "id": "ponsot-conseil-gestion",
+      "name": "PONSOT CONSEIL GESTION",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.ponsotconseilgestion.com/",
+      "registeredAt": "2026-11-02"
+    },
+    {
+      "id": "qonto",
+      "name": "QONTO",
+      "siren": "880118765",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://qonto.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "qweeby",
+      "name": "QWEEBY",
+      "siren": "509919692",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.qweeby.fr/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "ratioo",
+      "name": "RATIOO",
+      "siren": "881918338",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://ratioo.fr",
+      "registeredAt": "2026-10-09"
+    },
+    {
+      "id": "sage",
+      "name": "SAGE",
+      "siren": "313966129",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.sage.com/fr-fr/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.sap.com/france/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "scribee",
+      "name": "SCRIBEE",
+      "siren": "940852817",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.scribee.tech/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "seeburger",
+      "name": "SEEBURGER",
+      "siren": "420457236",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.seeburger.com/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "septeo",
+      "name": "SEPTEO",
+      "siren": "790675037",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.septeopdp.com",
+      "registeredAt": "2026-01-09"
+    },
+    {
+      "id": "seqino",
+      "name": "SEQINO",
+      "siren": "897734687",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://seqino.com",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "serensia-by-quadient",
+      "name": "SERENSIA by Quadient",
+      "siren": "477550370",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.serensia.com/",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "seres",
+      "name": "SERES",
+      "siren": "343778163",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.seres.fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "shine-solutions-aps",
+      "name": "Shine Solutions ApS",
+      "siren": "888920071",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.shine.fr/",
+      "registeredAt": "2026-05-21"
+    },
+    {
+      "id": "sni",
+      "name": "SNI",
+      "siren": "824102743",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://snitechnology.net/fr",
+      "registeredAt": "2026-04-13"
+    },
+    {
+      "id": "solo",
+      "name": "SOLO",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.solo.fr",
+      "registeredAt": "2026-02-16"
+    },
+    {
+      "id": "sovos",
+      "name": "SOVOS",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.saphety.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "spendesk",
+      "name": "SPENDESK",
+      "siren": "821893286",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.spendesk.com/fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "sps-commerce",
+      "name": "SPS COMMERCE",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://tiekinetix.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "srci",
+      "name": "SRCI",
+      "siren": "339144727",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://solutions.srci.fr/",
+      "registeredAt": "2026-01-19"
+    },
+    {
+      "id": "storecove",
+      "name": "STORECOVE",
+      "siren": "998939664",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.storecove.com/fr/fr",
+      "registeredAt": "2026-04-28"
+    },
+    {
+      "id": "super-pdp",
+      "name": "SUPER PDP",
+      "siren": "853322915",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.superpdp.tech/",
+      "registeredAt": "2025-12-22"
+    },
+    {
+      "id": "swile",
+      "name": "SWILE",
+      "siren": "824012173",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.swile.co/",
+      "registeredAt": "2026-11-02"
+    },
+    {
+      "id": "symtrax",
+      "name": "SYMTRAX",
+      "siren": "352073910",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.symtrax.com/fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "taxera",
+      "name": "TAXERA",
+      "siren": "919179663",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://taxera.tech/",
+      "registeredAt": "2026-06-04"
+    },
+    {
+      "id": "teamsystem-sellsy",
+      "name": "TeamSystem Sellsy",
+      "siren": "509961074",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://go.sellsy.com/",
+      "registeredAt": "2025-12-24"
+    },
+    {
+      "id": "tenor",
+      "name": "TENOR",
+      "siren": "345021661",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://tenorsolutions.com",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "tesisquare-spa",
+      "name": "TESISQUARE SPA",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.tesisquare.com/fr",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "tessi-technologies",
+      "name": "TESSI Technologies",
+      "siren": "382105823",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.tessi.eu/fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "tiime-pdp",
+      "name": "TIIME PDP",
+      "siren": "831280680",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.tiime.fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "tradeshift-babelway",
+      "name": "TRADESHIFT BABELWAY",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://tradeshift.com/fr",
+      "registeredAt": "2026-01-06"
+    },
+    {
+      "id": "transalis-limited",
+      "name": "TRANSALIS LIMITED",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.transalis.com/",
+      "registeredAt": "2026-01-19"
+    },
+    {
+      "id": "treso2",
+      "name": "TRESO2",
+      "siren": "807708243",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "http://www.treso2.com",
+      "registeredAt": "2026-01-08"
+    },
+    {
+      "id": "tungsten-automation-france",
+      "name": "TUNGSTEN AUTOMATION FRANCE",
+      "siren": "411088859",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.tungstenautomation.fr/",
+      "registeredAt": "2025-12-23"
+    },
+    {
+      "id": "tx2-concept",
+      "name": "TX2 Concept",
+      "siren": "429144967",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://tx2.fr",
+      "registeredAt": "2026-01-14"
+    },
+    {
+      "id": "ventya",
+      "name": "VENTYA",
+      "siren": "821839982",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.ventya.fr",
+      "registeredAt": "2025-12-18"
+    },
+    {
+      "id": "veryswing",
+      "name": "VERYSWING",
+      "siren": "540037603",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://veryswing.com/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "vosfactures",
+      "name": "VosFactures",
+      "siren": "880286232",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://vosfactures.fr/",
+      "registeredAt": "2026-04-15"
+    },
+    {
+      "id": "voxel-an-amadeus-company",
+      "name": "VOXEL, an Amadeus company",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.voxelgroup.net/facture-electronique/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "weproc",
+      "name": "WEPROC",
+      "siren": "853469161",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.weproc.com/fr/",
+      "registeredAt": "2025-12-23"
+    },
+    {
+      "id": "wisetech",
+      "name": "WISETECH",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.wisetechglobal.com/fr-fr/",
+      "registeredAt": "2026-01-15"
+    },
+    {
+      "id": "xelya",
+      "name": "XELYA",
+      "siren": "480607894",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.xelya.com/",
+      "registeredAt": "2026-05-13"
+    },
+    {
+      "id": "yooz-pdp",
+      "name": "YOOZ PDP",
+      "siren": "808386148",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.getyooz.com/fr",
+      "registeredAt": "2025-12-11"
+    },
+    {
+      "id": "ytems",
+      "name": "YTEMS",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://com.ytems.app/",
+      "registeredAt": "2026-08-03"
+    },
+    {
+      "id": "zefyr",
+      "name": "ZEFYR",
+      "siren": "",
+      "status": "Immatriculée — tests d'interopérabilité validés",
+      "website": "https://www.zefyr.net/",
+      "registeredAt": "2026-11-02"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "previousCount": 164,
+      "totalCount": 159,
+      "summary": "Depuis sa mise à jour du 18 décembre 2026, impots.gouv.fr ne publie plus la liste séparée des opérateurs en attente de tests d'interopérabilité et conserve uniquement les 159 Plateformes Agréées ayant validé l'ensemble des tests.",
+      "added": [],
+      "removed": [
+        "CENSE",
+        "EAGLESSOFT",
+        "Sage Holding France",
+        "Taxilla Europe BV",
+        "YUMAN"
+      ],
+      "renamed": [
+        {
+          "from": "FACTUREAPP",
+          "to": "FACTURESAPP"
+        }
+      ],
+      "sourceUrl": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees"
+    },
+    {
+      "date": "2026-12-09",
+      "previousCount": null,
+      "totalCount": 164,
+      "summary": "Relevé initial du registre officiel publié sur impots.gouv.fr : 159 Plateformes Agréées avec tests d'interopérabilité validés et 5 opérateurs alors recensés en attente de validation technique.",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "sourceUrl": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees"
+    }
+  ]
+}
